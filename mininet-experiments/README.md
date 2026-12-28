@@ -36,3 +36,7 @@ sudo python3 task3_topology.py
 FQ-CoDel recorded 54% UDP loss in that run, so the lower delay should be considered alongside packet loss. In the failover test, 160 of 161 ICMP probes received replies. The observed interval from failure trigger to the next successful reply was 80.495 ms, not a direct measurement of controller convergence alone.
 
 These are measurements from the original coursework report, not new benchmarks. The four Python listings were recovered from that report and passed syntax checks. Mininet and Ryu are not installed in the current review environment, so the network experiments were not rerun.
+
+## Assignment report
+
+[Read my original Mininet assignment report (PDF)](assignment-report.pdf) for the complete experiment setup, commands, screenshots and results.
